@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460); /* Background gradien gelap */
+  color: #e0e0e0;
+}
+
+/* Header Instruksi */
+#header {
+  position: absolute;
+  top: 30px;
+  width: 100%;
+  text-align: center;
+  z-index: 10;
+  text-shadow: 0 0 10px rgba(0, 150, 255, 0.5);
+}
+#header h1 {
+  font-size: 2.2em;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #90d0ff;
+}
+#header p {
+  font-size: 0.9em;
+  opacity: 0.8;
+}
+
+/* Control Panel (Glassmorphism) */
+#control-panel {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 15px;
+  padding: 15px 30px;
+  background: rgba(255, 255, 255, 0.08); /* Transparan */
+  backdrop-filter: blur(12px); /* Efek blur kaca */
+  -webkit-backdrop-filter: blur(12px); /* Untuk Safari */
+  border-radius: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  z-index: 100;
+}
+
+.control-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  background: rgba(100, 150, 255, 0.2); /* Biru transparan */
+  color: #c0d0ff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  font-size: 0.85em;
+  letter-spacing: 0.5px;
+  outline: none;
+}
+
+.control-btn .icon {
+  font-size: 1.2em;
+}
+
+.control-btn:hover {
+  background: rgba(100, 150, 255, 0.3);
+  transform: translateY(-2px);
+  color: white;
+}
+
+.control-btn.active {
+  background: #007bff; /* Biru terang */
+  color: white;
+  box-shadow: 0 0 15px rgba(0, 123, 255, 0.6), 0 0 30px rgba(0, 123, 255, 0.3);
+  transform: translateY(-1px);
+}
+
+.clear-btn {
+  background: rgba(255, 50, 50, 0.2);
+  color: #ff9090;
+}
+.clear-btn:hover {
+  background: rgba(255, 50, 50, 0.3);
+  color: white;
+}
+
+/* Optional: Animasi gradien background jika tidak di mode AR */
+body::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  background-size: 200% 200%;
+  animation: bgAnimation 15s ease infinite;
+  opacity: 0.15; /* Efek halus */
+  z-index: -1;
+}
+
+@keyframes bgAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}

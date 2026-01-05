@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR Polished App</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/addons/p5.sound.min.js"></script>
+  </head>
+  <body>
+    <div id="header">
+      <h1>Polished AR Demo</h1>
+      <p>Tap anywhere to place a glowing object!</p>
+    </div>
+
+    <div id="control-panel">
+      <button id="btn-box" class="control-btn active" onclick="setCurrentShape('box')">
+        <span class="icon">☐</span> Cube
+      </button>
+      <button id="btn-sphere" class="control-btn" onclick="setCurrentShape('sphere')">
+        <span class="icon">●</span> Sphere
+      </button>
+      <button id="btn-clear" class="control-btn clear-btn" onclick="clearObjects()">
+        <span class="icon">×</span> Clear
+      </button>
+    </div>
+
+    <script src="sketch.js"></script>
+  </body>
+</html>
